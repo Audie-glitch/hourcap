@@ -1,0 +1,37 @@
+:root {
+  --ink: #0c1218;
+  --paper: #141c24;
+  --paper-2: #1b2530;
+  --text: #e8eef4;
+  --muted: #8a97a4;
+  --line: #2a3540;
+  --gold: #e0b04a;
+  --gold-dim: rgba(224, 176, 74, 0.16);
+  --teal: #3ecfc0;
+  --coral: #e88a5a;
+  --violet: #9b8cff;
+  --danger: #e07070;
+  --focus-ring: rgba(224, 176, 74, 0.38);
+  font-family: Segoe UI, Avenir Next, system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--ink);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--ink);
+}
+
+#root { min-height: 100vh; }
+
+button, input, select, textarea { font-family: inherit; }
+button { cursor: pointer; }
+input, select, textarea { color: var(--text); }
